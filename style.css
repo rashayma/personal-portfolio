@@ -1,0 +1,5 @@
+body{
+    counter-reset: blue;
+    font: 1em sans-serif;
+    font-size: smaller;
+}
